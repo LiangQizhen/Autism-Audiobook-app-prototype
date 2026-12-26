@@ -1484,7 +1484,7 @@ appEl.addEventListener('input', function (e) {
   else if (k === 'email') { S.email = v; if (S.obErr && S.obErr.email && EMAIL_RE.test(v.trim())) { S.obErr.email = ''; e.target.classList.remove('bad'); e.target.removeAttribute('aria-invalid'); const m = document.getElementById('emErr'); if (m) m.remove(); } }
   else if (k === 'newname') S.newName = v;
   else if (k === 'piece') S.pieceName = v;
-  else if (k === 'q') { S.q = v; document.getElementById('libBody').innerHTML = libResults(); }
+  else if (k === 'q') { S.q = v; document.getElementById('libBody').innerHTML = libResults(); document.querySelectorAll('#libBody .rv').forEach(e => e.classList.add('in')); }
   else if (k === 'vol') { S.vol = +v; setMaster(); const l = document.getElementById('volv'); if (l) l.textContent = v + '%'; }
   else if (k === 'pvol') { S.pvol = +v; if (pianoBus) pianoBus.gain.value = S.pvol / 100; }
   else if (k === 'cap') { S.cap = +v; if (S.vol > S.cap) { S.vol = S.cap; setMaster(); } const l = document.getElementById('capv'); if (l) l.textContent = v + '%'; }
