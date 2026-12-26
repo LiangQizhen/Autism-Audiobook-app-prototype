@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- open book -->
+    <path android:fillColor="#FFFFFF" android:pathData="M30,40 C36,37 46,37 53,41 L53,72 C46,68 36,68 30,71 Z" />
+    <path android:fillColor="#C9D5E2" android:pathData="M78,40 C72,37 62,37 55,41 L55,72 C62,68 72,68 78,71 Z" />
+    <!-- music note -->
+    <path android:fillColor="#8E9CF5" android:pathData="M66,30 L66,46 C64.8,45.4 63.4,45.2 62,45.6 C59.4,46.4 58,48.6 58.8,50.6 C59.6,52.6 62.4,53.4 65,52.6 C67.2,51.9 68.6,50.2 68.6,48.4 L68.6,35 L74,33.6 L74,30.8 Z" />
+</vector>
